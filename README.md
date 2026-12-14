@@ -35,7 +35,7 @@ The application offers a demo where you can switch between the two roles. The wa
 4. Explore the learner's practice games, toolkit, Pip, journal and progress. In the coach workspace, review results and explore the next seven-day plan.
 5. To try separate accounts, leave the demo and create a coach account. Copy its invite code, then register a learner in another browser session. Refresh the coach dashboard to see the learner. Role switching is available in the demo.
 
-The live deployment and this source snapshot may differ. In particular, a newer Pip tool-suggestion flow is included in this repository and has not been deployed to the live app.
+The live app includes contextual Pip suggestions. After a few exchanges, Pip can offer a relevant activity. Explicit tool requests work immediately, and requests to just listen suppress suggestions.
 
 ## Run locally
 
